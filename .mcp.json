@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "calobook": {
+      "type": "http",
+      "url": "https://api.calobook.app/functions/v1/mcp"
+    }
+  }
+}

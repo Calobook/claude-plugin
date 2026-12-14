@@ -1,0 +1,20 @@
+{
+  "name": "calobook",
+  "displayName": "Calobook",
+  "version": "1.0.0",
+  "description": "Ask about your own Calobook record: meals and nutrients, water, weight, workouts and steps, daily burn, weekly check-ins and your plan. Read only.",
+  "author": {
+    "name": "Calobook",
+    "email": "support@calobook.app",
+    "url": "https://calobook.app"
+  },
+  "homepage": "https://calobook.app",
+  "repository": "https://github.com/Calobook/claude-plugin",
+  "license": "MIT",
+  "keywords": ["nutrition", "calories", "protein", "meals", "weight", "fitness"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://calobook.app/claude/",
+  "supportUrl": "https://calobook.app/support/",
+  "privacyPolicyUrl": "https://calobook.app/privacy/",
+  "termsOfServiceUrl": "https://calobook.app/terms/"
+}
