@@ -1,8 +1,8 @@
 {
   "name": "calobook",
   "displayName": "Calobook",
-  "version": "1.0.0",
-  "description": "Ask about your own Calobook record: meals and nutrients, water, weight, workouts and steps, daily burn, weekly check-ins and your plan. Read only.",
+  "version": "1.0.1",
+  "description": "Ask about your Calobook food and nutrition record: calories, protein and macros in your meals, water, weight, workouts, steps, daily burn and your plan. Read only.",
   "author": {
     "name": "Calobook",
     "email": "support@calobook.app",
