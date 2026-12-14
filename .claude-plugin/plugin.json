@@ -12,7 +12,7 @@
   "repository": "https://github.com/Calobook/claude-plugin",
   "license": "MIT",
   "keywords": ["nutrition", "calories", "protein", "meals", "weight", "fitness"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://calobook.app/claude/",
   "supportUrl": "https://calobook.app/support/",
   "privacyPolicyUrl": "https://calobook.app/privacy/",
